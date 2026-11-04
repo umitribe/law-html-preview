@@ -1,21 +1,21 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-10-01",
-      "ci-build-number": "1.0.52",
+      "build-date": "2026-11-04",
+      "ci-build-number": "1.0.53",
       "ci-project": "umitribe/law-xml",
-      "codified-date": "2026-09-28",
+      "codified-date": "2026-10-24",
       "platform": {
         "reproducible": "false",
-        "version": "2.22.8"
+        "version": "2.23.2"
       },
       "repositories": [
         {
-          "commit": "6a512fdf9801079494b42864aa918dff9e70410e",
+          "commit": "15b9915b399200746ef3bbdf98533b8f29435541",
           "name": "umitribe/law-xml"
         },
         {
-          "commit": "66fcfce79537b0e2adfe27fa5940ed8c3d9abbb9",
+          "commit": "8b81cd466810e8204252d5507ba7ddd4a6ed51c2",
           "name": "umitribe/law-xml-codified-preview"
         }
       ],
