@@ -11,6 +11,10 @@
         {
           "commit": "089a7dd41f62a4bb47e01339a8f3a6b93ceace0b",
           "name": "umitribe/law-xml"
+        },
+        {
+          "commit": "6ac9740a8220413cc9919e000a277085ae8d27cb",
+          "name": "umitribe/law-xml-codified-preview"
         }
       ],
       "search": {
