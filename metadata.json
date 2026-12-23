@@ -9,11 +9,11 @@
       },
       "repositories": [
         {
-          "commit": "089a7dd41f62a4bb47e01339a8f3a6b93ceace0b",
+          "commit": "c9592ff1051bd6f970bd6835a5317067eed62b4a",
           "name": "umitribe/law-xml"
         },
         {
-          "commit": "9f603da0f5047f5cb24f7e14e24b58afbbcd1ddc",
+          "commit": "c6f10c7728f98cdb194116bad949752b4a3d531d",
           "name": "umitribe/law-xml-codified-preview"
         }
       ],
