@@ -2,8 +2,6 @@
   "meta": {
     "build": {
       "build-date": "2026-12-23",
-      "ci-build-number": "1.0.55",
-      "ci-project": "umitribe/law-xml",
       "codified-date": "2026-12-18",
       "platform": {
         "reproducible": "false",
@@ -15,7 +13,7 @@
           "name": "umitribe/law-xml"
         },
         {
-          "commit": "307aa1704918ac779ccca3a27c4a7c4654fb6e50",
+          "commit": "6ac9740a8220413cc9919e000a277085ae8d27cb",
           "name": "umitribe/law-xml-codified-preview"
         }
       ],
